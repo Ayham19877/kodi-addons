@@ -1,9 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <addons>
-  <addon id="plugin.video.multi-movieseries-7k2p9x" name="Shaheen Movies" version="1.0.10" provider-name="Brio">
+  <addon id="plugin.video.multi-movieseries-7k2p9x" name="Shaheen Movies" version="1.0.19" provider-name="Brio">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="inputstream.adaptive" version="2.0.0" />
+      <import addon="script.module.resolveurl" version="5.1.0" optional="true" />
     </requires>
     <extension point="xbmc.python.pluginsource" library="addon.py">
       <provides>video</provides>
